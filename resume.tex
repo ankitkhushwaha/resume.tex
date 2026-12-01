@@ -7,6 +7,9 @@
 
 \documentclass[letterpaper,11pt]{article}
 
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -118,8 +121,12 @@
 
 \begin{document}
 
+\noindent
+\begin{minipage}[t]{0.86\textwidth}
+  \vspace{0pt}
+
 \begin{center}
-  {\Huge \scshape Ankit Khushwaha} \\ \vspace{2pt}
+  {\Huge \mdseries\scshape Ankit Khushwaha} \\ \vspace{2pt}
   \raisebox{-0.2\height}\faPhone\ \href{tel:+917428061540}{\underline{+91-7428061540}} ~
   \href{mailto:ankitkhushwaha.dev@gmail.com}{\raisebox{-0.2\height}\faEnvelope\
   \underline{ankitkhushwaha.dev@gmail.com}} ~
@@ -129,9 +136,17 @@
   ~
   \href{https://ankitkdev.com/}{\raisebox{-0.2\height}\faGlobe\ \underline{blog}}
 
-  \vspace{-8pt}
 \end{center}
 
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.12\textwidth}
+  \vspace{-3pt}
+  \raggedleft
+  \includegraphics[width=1.6cm]{assets/iitdh-logo.png}
+\end{minipage}
+
+  \vspace{-8pt}
 %-----------EDUCATION-----------
 \section{Education}
 \resumeSubHeadingListStart
