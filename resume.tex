@@ -161,31 +161,29 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
     \small{
-    \item \textbf{Languages:} C, C++, Python\\
+    \item \textbf{Languages:} C, Python\\
       \vspace{-2pt}
-    \item \textbf{Systems \& Tools:} Linux, QEMU, U-boot, GDB, GNU Make, Kbuild, Git \\
+    \item \textbf{Systems \& Tools:} Linux, QEMU, U-boot, GDB, GNU Make, Kbuild, Git, i2c-tools \\
       \vspace{-2pt}
     \item \textbf{Core Skills:} Linux Device Driver, Kernel Modules,
  Kernel Debugging, Device Tree, System Programming \\
 
       \vspace{-2pt}
-    \item \textbf{Kernel Subsystems:} I2C, Platform/Custom Bus, Character Drivers, Sysfs, Procfs, Timers, Workqueues, Interrupt Handling, Synchronization \\
+    \item \textbf{Kernel Subsystems:} I2C, SMBus, Hwmon, Regmap,  Platform devices, Character Drivers, Sysfs, Procfs, Timers, Workqueues, Interrupt Handling, Synchronization \\
 
       \vspace{-2pt}
-    \item \textbf{Familiar With:}  Shell Scripting, Computer Architecture, Web Development\\
+    \item \textbf{Familiar With:} C++, Shell Scripting, Computer Architecture, Web Development\\
     }
-\vspace{-2pt}
 \end{itemize}
 \vspace{-18pt}
 
-%--------------------------------
+% -----------EXPERIENCE-----------
 \section{Experience}
 \resumeSubHeadingListStart
 \vspace{-2pt}
 \resumeSubheading
 {Linux Foundation Mentorship (LFX '25) - Linux Kernel}{Sept 2025 - Dec 2025}
-{Mentee}{\href{https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=grep\&q=ankitkhushwaha.linux\%40gmail.com}{Upstream
-Linux Kernel Patches}}
+{Mentee}{\href{https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=grep\&q=ankitkhushwaha.linux\%40gmail.com}{\underline{Patches}}}
 \vspace{-6pt}
 \resumeItemListStart
 \resumeItem{Contributed 10+ patches across Linux kernel selftests in
@@ -200,47 +198,24 @@ fix uninitialized variables and invalid memory usage.}
 \resumeSubHeadingListEnd
 \vspace{-25pt}
 
-\resumeSubHeadingListStart
-
-\resumeSubheading
-{Acadia Ventures}{July 2025 - Aug 2025}
-{Research and Development Intern}{Remote}
-\resumeItemListStart
-\resumeItem{Built a structured testing framework with fixtures to
-  manage inter-test dependencies,
-streamlining test maintenance and enabling faster debugging cycles.}
-\resumeItem{Implemented secure JWT-based authentication with
-role-based access, strengthening API security and control.}
-\resumeItem{Built notification system using event
-triggers and async tasks, improving user engagement with timely alerts.}
-\resumeItemListEnd
-
-\resumeSubHeadingListEnd
-\vspace{-16pt}
-
-% -----------EXPERIENCE-----------
-
-% \section{Open-Source Contribution}
-% \resumeSubHeadingListStart
-% \resumeSubheading
-% {Scientific Python Libraries}
-% {{\href{https://github.com/sunpy/sunpy/issues?q=is\%3Apr+is\%3Aopen+author\%3Aankitkhushwaha}{SunPy}}
-%  -
-% \href{https://github.com/StingraySoftware/stingray/issues?q=is\%3Apr+is\%3Aopen+author\%3Aankitkhushwaha}{Stingray}}
-% {}{}
-% \vspace{-20pt}
-% \resumeItemListStart
-% \resumeItem{Contributed to \textbf{SunPy} and \textbf{Stingray}, open-source Python libraries for scientific data analysis.}
-% \resumeItem{Enhanced time-series analysis, data processing, ingestion, and visualization capabilities across both libraries.}
-% \resumeItem{Redesigned documentation UI and Improved data handling, utility functions, documentation, and maintainability.}
-% \resumeItem{Contributed to CI/CD automation, release workflows, code reviews, and issue discussions with project maintainers.}
-% \resumeItemListEnd
-% \resumeSubHeadingListEnd
-% \vspace{-12pt}
-
 %-----------PROJECTS-----------
 \section{Projects}
 \vspace{-3pt}
+
+\resumeSubHeadingListStart
+\resumeSubheading
+{Linux I2C Temperature Sensor (LM75) Driver}
+{\href{https://github.com/ankitkhushwaha/linux-i2c-temp-driver}{\faGithub}}
+{C, Linux Kernel, I2C, hwmon, regmap}{}
+\vspace{-5pt}
+\resumeItemListStart
+\resumeItem{Built a kernel driver for the \textbf{LM75} temperature sensor using the \textbf{hwmon} subsystem and \textbf{regmap}, exposing temperature, limit and shutdown control through standard \textbf{sysfs} attributes.}
+\resumeItem{Handled the mixed 8-bit and 16-bit register layout with regmap access tables and \textbf{SMBus} calls, and protected shared driver state with a \textbf{mutex}.}
+\resumeItem{Implemented \textbf{hwmon} read/write callbacks for the sysfs attributes and enforced per-register access rules using \textbf{regmap} read, write and volatile access tables.}
+\resumeItem{Validated the driver on \textbf{BeagleBone Black} and debugged I2C transfers using a \textbf{logic analyzer} and kernel logs.}
+\resumeItemListEnd
+\vspace{-8pt}
+\resumeSubHeadingListEnd
 
 \resumeSubHeadingListStart
 \resumeSubheading
@@ -280,13 +255,13 @@ triggers and async tasks, improving user engagement with timely alerts.}
 {The Linux Foundation}
 {Issued Aug 2025}
 {LFD103: A Beginner's Guide to Linux Kernel Development}
-{\href{https://www.credly.com/badges/84d27b87-bf04-43fb-971b-6484b78cb651/public_url}{Credly}}
+{\href{https://www.credly.com/badges/84d27b87-bf04-43fb-971b-6484b78cb651/public_url}{\underline{Credly}}}
 \vspace{-4pt}
 \resumeSubheading
 {Udemy}
 {Issued July 2026}
 {LDD1: Linux Device Driver Programming With Beaglebone Black}
-{\href{https://www.udemy.com/certificate/UC-5013297e-6908-4e59-8aef-18bf2e4a293e/}{Udemy}}
+{\href{https://www.udemy.com/certificate/UC-5013297e-6908-4e59-8aef-18bf2e4a293e/}{\underline{Udemy}}}
 
 \resumeSubHeadingListEnd
 \end{document}
