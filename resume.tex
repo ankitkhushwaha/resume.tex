@@ -122,8 +122,8 @@
 \begin{document}
 
 \noindent
-\begin{minipage}[t]{0.86\textwidth}
-  \vspace{0pt}
+\begin{minipage}[t]{0.90\textwidth}
+\vspace{0pt}
 
 \begin{center}
   {\Huge \mdseries\scshape Ankit Khushwaha} \\ \vspace{2pt}
@@ -134,16 +134,18 @@
   ~
   \href{https://github.com/ankitkhushwaha}{\raisebox{-0.2\height}\faGithub\ \underline{github}}
   ~
+  \href{https://lore.kernel.org/all/?q=ankit+khushwaha}{\faLinux\ \underline{patches}}
+  ~
   \href{https://ankitkdev.com/}{\raisebox{-0.2\height}\faGlobe\ \underline{blog}}
 
 \end{center}
 
 \end{minipage}
 \hfill
-\begin{minipage}[t]{0.12\textwidth}
-  \vspace{-3pt}
+\begin{minipage}[t]{0.09\textwidth}
+\vspace{-3pt}
   \raggedleft
-  \includegraphics[width=1.6cm]{assets/iitdh-logo.png}
+  \includegraphics[width=1.4cm]{assets/iitdh-logo.png}
 \end{minipage}
 
   \vspace{-8pt}
@@ -161,21 +163,21 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
     \small{
-    \item \textbf{Languages:} C, Python\\
-      \vspace{-2pt}
+    \item \textbf{Languages:} C\\
+      \vspace{-4pt}
     \item \textbf{Systems \& Tools:} Linux, QEMU, U-boot, GDB, GNU Make, Kbuild, Git, i2c-tools \\
-      \vspace{-2pt}
+      \vspace{-4pt}
     \item \textbf{Core Skills:} Linux Device Driver, Kernel Modules,
- Kernel Debugging, Device Tree, System Programming \\
+ Kernel Debugging, Device Tree, DT Bindings, System Programming \\
 
-      \vspace{-2pt}
+      \vspace{-4pt}
     \item \textbf{Kernel Subsystems:} I2C, SMBus, Hwmon, Regmap,  Platform devices, Character Drivers, Sysfs, Procfs, Timers, Workqueues, Interrupt Handling, Synchronization \\
 
-      \vspace{-2pt}
-    \item \textbf{Familiar With:} C++, Shell Scripting, Computer Architecture, Web Development\\
+      \vspace{-4pt}
+    \item \textbf{Familiar With:} Python, C++, Shell Scripting, Computer Architecture, Web Development\\
     }
 \end{itemize}
-\vspace{-18pt}
+\vspace{-22pt}
 
 % -----------EXPERIENCE-----------
 \section{Experience}
@@ -183,36 +185,49 @@
 \vspace{-2pt}
 \resumeSubheading
 {Linux Foundation Mentorship (LFX '25) - Linux Kernel}{Sept 2025 - Dec 2025}
-{Mentee}{\href{https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=grep\&q=ankitkhushwaha.linux\%40gmail.com}{\underline{Patches}}}
+{Mentee}{\href{https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author\&q=ankit+khushwaha}{\underline{commits}}}
 \vspace{-6pt}
 \resumeItemListStart
-\resumeItem{Contributed 10+ patches across Linux kernel selftests in
+\resumeItem{Contributed 10+ patches to Linux kernel selftests in
 net, mm, tls, mptcp, and user\_events subsystems.}
-\resumeItem{Analyzed syzbot bugs using QEMU and
-analyzed execution paths with ftrace \& gdb to identify root causes.}
-\resumeItem{Performed memory error analysis using KASAN to detect and
-fix uninitialized variables and invalid memory usage.}
-\resumeItem{Collaborated with mentors and upstream contributors through mailing-list discussions, code reviews, \& patch revisions.}
+\resumeItem{Debugged syzbot bugs using QEMU and
+analyzed execution paths with ftrace \& GDB to identify root causes.}
+\resumeItem{Used KASAN to detect and fix uninitialized variables and invalid memory accesses.}
+\resumeItem{Collaborated with mentors and upstream maintainers through mailing-list discussions, code reviews \& patch revisions.}
 
 \resumeItemListEnd
 \resumeSubHeadingListEnd
-\vspace{-25pt}
 
-%-----------PROJECTS-----------
-\section{Projects}
-\vspace{-3pt}
+\vspace{-10pt}
 
 \resumeSubHeadingListStart
 \resumeSubheading
-{Linux I2C Temperature Sensor (LM75) Driver}
-{\href{https://github.com/ankitkhushwaha/linux-i2c-temp-driver}{\faGithub}}
-{C, Linux Kernel, I2C, hwmon, regmap}{}
+{Acadia Ventures}{July 2025 -- Aug 2025}
+{Research and Development Intern}{Remote}
+\vspace{-4pt}
+\resumeItemListStart
+\resumeItem{Built a Python testing framework using fixtures to manage inter-test dependencies, simplifying test maintenance and debugging.}
+\resumeItem{Implemented JWT-based authentication with role-based access control to secure APIs.}
+\resumeItem{Built an event-driven notification system using asynchronous tasks to deliver timely alerts.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+\resumeSubHeadingListStart
+\resumeSubheading
+{LM75 Temperature Monitor with LCD Driver}
+{\href{https://github.com/ankitkhushwaha/linux-temp-display-driver}{\faGithub}}
+{C, Linux Kernel, Device Tree, I2C, GPIO, hwmon, regmap, charlcd}{}
 \vspace{-5pt}
 \resumeItemListStart
-\resumeItem{Built a kernel driver for the \textbf{LM75} temperature sensor using the \textbf{hwmon} subsystem and \textbf{regmap}, exposing temperature, limit and shutdown control through standard \textbf{sysfs} attributes.}
-\resumeItem{Handled the mixed 8-bit and 16-bit register layout with regmap access tables and \textbf{SMBus} calls, and protected shared driver state with a \textbf{mutex}.}
-\resumeItem{Implemented \textbf{hwmon} read/write callbacks for the sysfs attributes and enforced per-register access rules using \textbf{regmap} read, write and volatile access tables.}
-\resumeItem{Validated the driver on \textbf{BeagleBone Black} and debugged I2C transfers using a \textbf{logic analyzer} and kernel logs.}
+\resumeItem{Developed \textbf{Linux kernel} drivers for an \textbf{LM75} I2C temperature sensor and a \textbf{JHD162A} character LCD, using delayed work to refresh live temperature readings.}
+\resumeItem{Integrated the LM75 with the \textbf{hwmon} subsystem using \textbf{regmap}, exposing temperature, over-temperature limit, hysteresis and shutdown control through \textbf{sysfs}.}
+\resumeItem{Integrated the JHD162A with the \textbf{charlcd} subsystem over 4-bit GPIO, enabling userspace applications to write text through \texttt{/dev/lcd}.}
+\resumeItem{Designed reusable LCD hardware helpers shared by the charlcd and temperature-display drivers.}
+\resumeItem{Added Device Tree support for the BeagleBone Black, along with deferred-probe handling and resource cleanup.}
 \resumeItemListEnd
 \vspace{-8pt}
 \resumeSubHeadingListEnd
@@ -222,34 +237,34 @@ fix uninitialized variables and invalid memory usage.}
 {Linux I2C EEPROM Driver}
 {\href{https://github.com/ankitkhushwaha/linux-i2c-eeprom-driver}{\faGithub}}
 {C, Linux Kernel, I2C, Device Driver}{}
-\vspace{-5pt}
+\vspace{-7pt}
 \resumeItemListStart
-\resumeItem{Developed a Linux \textbf{I2C client driver} for an EEPROM device, implementing \textbf{probe/remove} lifecycle and device--driver matching via the \textbf{I2C ID table}.}
-\resumeItem{Implemented byte-level and page-aware \textbf{read/write} access over the I2C bus using the kernel \textbf{I2C transfer APIs}.}
-\resumeItem{Exposed EEPROM contents to user space through a \textbf{sysfs/character device interface} with proper \textbf{bounds checking and error handling}.}
-\resumeItem{Protected concurrent accesses with \textbf{mutex-based locking} and handled write-cycle delays and transfer failures for reliable operation.}
-\resumeItem{Validated the driver with \textbf{beaglebone black} and debugged using kernel logs and \textbf{dynamic debug}.}
+\resumeItem{Developed a Linux \textbf{I2C client driver} for an EEPROM, implementing byte-level and page-aware read/write access using the kernel I2C transfer APIs.}
+\resumeItem{Exposed EEPROM contents to user space through \textbf{sysfs} and \textbf{character device} interfaces, with bounds checking and error handling.}
+\resumeItem{Protected concurrent access with mutex locking, and handled write-cycle delays and transfer failures.}
+\resumeItem{Validated the driver on a \textbf{BeagleBone Black} and debugged it using kernel logs and dynamic debug.}
 \resumeItemListEnd
-\vspace{-8pt}
 \resumeSubHeadingListEnd
 
+\vspace{-8pt}
+
 \resumeSubHeadingListStart
-\vspace{-3pt}
 \resumeSubheading
 {Mini SoC Device Model}
 {\href{https://github.com/ankitkhushwaha/mini-soc-device-model}{\faGithub}}
 {C, Linux Kernel, Device Model, Makefile}{}
 \vspace{-3pt}
 \resumeItemListStart
-\resumeItem{Built a simulated \textbf{SoC sensor hub} as three kernel modules (bus, device, driver) implementing a custom \textbf{\texttt{bus\_type}} modelled on the Linux \textbf{platform bus}.}
-\resumeItem{Implemented \textbf{device/driver matching, probe/remove, and sysfs unbinding}, along with \textbf{\texttt{struct device}} lifecycle management .}
-\resumeItem{Added \textbf{Device Tree} support by binding \textbf{\texttt{of\_node}} to devices with \texttt{device\_set\_node()} and populating and tearing down devices from DT nodes}
-\resumeItem{Tested on \textbf{ARM QEMU} with a cross-compiled kernel and debugged with \textbf{gdb} using kernel GDB scripts.}\resumeItemListEnd
+\resumeItem{Built a simulated \textbf{SoC sensor hub} as three kernel modules (bus, device, driver), with a custom \texttt{bus\_type} modelled on the Linux platform bus.}
+\resumeItem{Implemented device--driver matching, probe/remove, sysfs unbinding and \texttt{struct device} lifecycle management.}
+\resumeItem{Added \textbf{Device Tree} support, creating and removing devices from DT nodes and attaching each \texttt{of\_node} with \texttt{device\_set\_node()}.}
+\resumeItem{Tested on \textbf{ARM QEMU} with a cross-compiled kernel and debugged using GDB with the kernel GDB scripts.}
+\resumeItemListEnd
 \vspace{-8pt}
 \resumeSubHeadingListEnd
 
-
 \section{Certifications}
+\vspace{-3pt}
 \resumeSubHeadingListStart
 \resumeSubheading
 {The Linux Foundation}
